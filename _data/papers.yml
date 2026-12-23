@@ -1,4 +1,5 @@
 - title: "The Work to Make a Heat Pump Work: Investigation into the Adoption of Domestic Heat Pumps through Social Practice and Complex Systems"
+  topic: "Other Works"
   authors: "Sarah Wilkie, <strong>Qiushuo Cheng</strong>, Cicely Mathews, Abdelrahman Otify, Fin J Schofield, Ellen Weir, Paul Marshall, and Aisling Ann O'Kane."
   venue: "The 8th ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies"
   venue_abbr: "COMPASS"
@@ -9,6 +10,7 @@
   url: "https://dl.acm.org/doi/10.1145/3715335.3735461"
 
 - title: "Your Turn: At Home Turning Angle Estimation for Parkinson’s Disease Severity Assessment"
+  topic: "Digital Health"
   authors: "<strong>Qiushuo Cheng</strong>, Catherine Morgan, Arindam Sikdar, Alessandro Masullo, Alan Whone, and Majid Mirmehdi."
   venue: "Artificial Intelligence in Medicine"
   venue_note: "(IF = 7.8)"
@@ -20,6 +22,7 @@
   url: "https://www.sciencedirect.com/science/article/pii/S0933365725001290?via%3Dihub"
 
 - title: "Skeleton-Snippet Contrastive Learning with Multiscale Feature Fusion for Action Localisation"
+  topic: "Computer Vision"
   authors: "<strong>Qiushuo Cheng</strong>, Jingjing Liu, Catherine Morgan, Alan Whone, and Majid Mirmehdi."
   venue: "International Conference on Pattern Recognition"
   venue_abbr: "ICPR"
@@ -32,6 +35,7 @@
   url: "https://arxiv.org/abs/2512.16504"
 
 - title: "Evaluation Protocols and Validation for Cameras in Indoor Healthcare Monitoring"
+  topic: "Digital Health"
   authors: "Amirhossein Dadashzadeh, Jingjing Liu, Qianhui Men, <strong>Qiushuo Cheng</strong>, Kirsty Scott, Lisa Alcock, Ian Craddock, and Majid Mirmehdi."
   venue: "Sensors"
   short_venue: "Sensors"
@@ -42,6 +46,7 @@
   url: "https://doi.org/10.3390/s26175460"
 
 - title: "Every Step of the Way: Video-based Parkinsonian Turning Step Counting."
+  topic: "Computer Vision"
   authors: "<strong>Qiushuo Cheng</strong>, Jingjing Liu, Catherine Morgan, Alan Whone, and Majid Mirmehdi."
   venue: "British Machine Vision Conference"
   venue_abbr: "BMVC"

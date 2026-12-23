@@ -88,19 +88,19 @@
         <div class="papers-content">
           <h2 id="papers-heading">Publications</h2>
           {% assign papers = site.data.papers | reverse %}
-          {% assign paper_years = papers | group_by: 'year' | sort: 'name' | reverse %}
-          <div id="publication-year-filters" class="year-filters" role="group" aria-label="Filter publications by year" hidden>
-            {% for year_group in paper_years %}
-              <button type="button" data-filter-year="{{ year_group.name | escape }}" aria-pressed="false" aria-controls="paper-list">{{ year_group.name | escape }}</button>
+          {% assign paper_topics = papers | group_by: 'topic' | sort: 'name' %}
+          <div id="publication-topic-filters" class="topic-filters" role="group" aria-label="Filter publications by topic" hidden>
+            {% for topic_group in paper_topics %}
+              <button type="button" data-filter-topic="{{ topic_group.name | escape }}" aria-pressed="false" aria-controls="paper-list">{{ topic_group.name | escape }}</button>
             {% endfor %}
           </div>
           <p id="publication-filter-status" class="visually-hidden" role="status" aria-live="polite" hidden></p>
-          <div id="paper-list" class="paper-years">
-            {% for year_group in paper_years %}
-              <section class="paper-year" data-year="{{ year_group.name | escape }}" aria-labelledby="papers-{{ year_group.name | escape }}">
-                <h3 class="paper-year-heading" id="papers-{{ year_group.name | escape }}">{{ year_group.name | escape }}</h3>
+          <div id="paper-list" class="paper-topics">
+            {% for topic_group in paper_topics %}
+              <section class="paper-topic" data-topic="{{ topic_group.name | escape }}" aria-labelledby="papers-{{ topic_group.name | slugify }}">
+                <h3 class="paper-topic-heading" id="papers-{{ topic_group.name | slugify }}">{{ topic_group.name | escape }}</h3>
                 <div class="paper-list">
-                  {% for paper in year_group.items %}
+                  {% for paper in topic_group.items %}
                     {% assign has_demo = false %}
                     {% if paper.image and paper.show_demo != false %}{% assign has_demo = true %}{% endif %}
                     <article class="paper{% if has_demo %} has-demo{% endif %}">

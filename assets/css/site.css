@@ -135,23 +135,23 @@ h2 {
 .papers {
   width: min(var(--content-width), calc(100% - 64px));
   margin: 0 auto;
-  padding: 0 0 72px;
+  padding-bottom: 16px;
 }
 
 .papers-content { max-width: var(--content-width); margin: 0 auto; }
 
 .papers h2 { margin-bottom: 28px; }
 
-.year-filters {
+.topic-filters {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
-  margin-bottom: 44px;
+  margin-bottom: 12px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--line);
 }
 
-.year-filters button {
+.topic-filters button {
   min-height: 44px;
   padding: 8px 22px;
   border: 0;
@@ -163,8 +163,8 @@ h2 {
   cursor: pointer;
 }
 
-.year-filters button:hover { background: #f5f5f5; color: var(--accent); }
-.year-filters button[aria-pressed="true"] { border-bottom-color: var(--accent); color: var(--accent); }
+.topic-filters button:hover { background: #f5f5f5; color: var(--accent); }
+.topic-filters button[aria-pressed="true"] { border-bottom-color: var(--accent); color: var(--accent); }
 
 .visually-hidden {
   position: absolute;
@@ -178,16 +178,16 @@ h2 {
   border: 0;
 }
 
-.paper-year + .paper-year {
+.paper-topic + .paper-topic {
   margin-top: 56px;
   padding-top: 44px;
   border-top: 1px solid var(--line);
 }
 
-.paper-years.is-filtered .paper-year { margin-top: 0; padding-top: 0; border-top: 0; }
-.paper-years.is-filtered .paper-year-heading { display: none; }
+.paper-topics.is-filtered .paper-topic[data-topic] { margin-top: 0; padding-top: 0; border-top: 0; }
+.paper-topics.is-filtered [data-topic] .paper-topic-heading { display: none; }
 
-.paper-year-heading {
+.paper-topic-heading {
   margin: 0 0 28px;
   color: var(--heading);
   font-size: 20px;
@@ -195,12 +195,12 @@ h2 {
   line-height: 1.4;
 }
 
-.paper-list { display: flex; flex-direction: column; gap: 44px; }
+.paper-list { display: flex; flex-direction: column; gap: 16px; }
 
 .paper { padding: 0; }
 
 .paper + .paper {
-  padding-top: 44px;
+  padding-top: 16px;
   border-top: 1px solid var(--line);
 }
 

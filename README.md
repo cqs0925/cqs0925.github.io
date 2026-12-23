@@ -18,12 +18,9 @@ Then open <http://localhost:4000>.
   [_config.yml](./_config.yml). Keep `description`, `job_title`, and
   `affiliation` current: they also supply search metadata and structured data.
 - Add publications to [_data/papers.yml](./_data/papers.yml), oldest first.
-  The page groups every paper by `year`, with the newest year first and
-  entries in reverse order within each year, without topic filtering.
-  The year selection bar is generated from the publication data. It selects
-  the newest year by default and shows one year at a time, without repeating
-  the selected year's heading; all papers stay readable when JavaScript is
-  disabled.
+  Set each paper’s `topic` to Computer Vision, Digital Health, or Other Works.
+  Computer Vision is selected by default; each filter shows only its own publications.
+  Without JavaScript all topic groups remain readable.
   Set `venue` to the full conference or journal name. For conferences, set
   `venue_abbr` to show the abbreviation in parentheses; only the abbreviation
   is bold. Journal names remain bold.
